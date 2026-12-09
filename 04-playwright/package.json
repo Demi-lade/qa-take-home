@@ -1,0 +1,14 @@
+{
+  "name": "parabank-playwright-tests",
+  "version": "1.0.0",
+  "description": "Section 4 - Playwright web tests for the ParaBank demo site",
+  "private": true,
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
