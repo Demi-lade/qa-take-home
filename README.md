@@ -97,6 +97,5 @@ Approximate split (estimated from my session, not separate Toggl entries):
 
 ## Not done / next steps
 
-- **Section 3 (Appium) and section 9 (k6)** were not attempted within the time limit. Next I would: (3) build the Maven/TestNG POM project with `BaseTest`, `BasePage`, `LoginPage`, `CatalogPage`, `CartPage`, `CheckoutPage`, accessibility-id locators and a `config.properties`; (9) write the k6 script with `setup()` registration/login, the 0→10→0 ramp and the p95 < 800 ms / < 1 % error thresholds.
-- Add the Postman collection to CI with Newman, and the Playwright tests to a GitHub Actions workflow.
-- Turn the section 8 queries into a scheduled reconciliation job that alerts on any row returned.
+- **Section 3 (Appium) and section 9 (k6)** were not attempted within the time limit.
+  
